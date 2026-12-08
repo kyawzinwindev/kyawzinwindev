@@ -1,30 +1,40 @@
-<div align="center">
+## Hi, I’m Kyaw Zin Win.
 
-## Kyaw Zin Win
+I’m a backend and systems engineer working with **Laravel** and **Node.js**.
 
-Backend & Systems Engineer · Laravel & Node.js
-
-### I build the part you don’t see.
-
-Resilient backend systems, real-time architectures,<br>
-versioned APIs and modern AI integrations.
-
+<details>
+<summary><b>What do I build?</b></summary>
 <br>
 
-<kbd>Client / Web</kbd> → <kbd>Nginx / REST APIs</kbd> → <kbd>Laravel / NestJS</kbd> → <kbd>MySQL / Redis / AWS</kbd>
+Resilient backend systems, real-time architectures, versioned APIs and modern AI integrations.
 
+</details>
+
+<details>
+<summary><b>How does a request travel?</b></summary>
 <br>
 
-<kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>Livewire</kbd> <kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>REST APIs</kbd><br>
-<kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd><br>
-<kbd>MySQL</kbd> <kbd>PostgreSQL</kbd> <kbd>MongoDB</kbd> <kbd>Redis</kbd><br>
-<kbd>AWS</kbd> <kbd>Docker</kbd> <kbd>Nginx</kbd> <kbd>Git</kbd>
+Client / Web → Nginx / REST APIs → Laravel / NestJS → MySQL / Redis / AWS
 
+</details>
+
+<details>
+<summary><b>What’s in my stack?</b></summary>
 <br>
 
-Currently studying for a BSc (Hons) Computing.
+- **Backend:** PHP, Laravel, Livewire, Node.js, NestJS, REST APIs
+- **Languages and UI:** JavaScript, TypeScript, React
+- **Data:** MySQL, PostgreSQL, MongoDB, Redis
+- **Infrastructure:** AWS, Docker, Nginx, Git
 
-[Portfolio](https://kyawzinwin-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kyawzinwindev) · [kyawzinwindev@gmail.com](mailto:kyawzinwindev@gmail.com)
+</details>
 
-</div>
+<details>
+<summary><b>What am I learning?</b></summary>
+<br>
 
+I’m studying for a BSc (Hons) Computing to strengthen my computer science foundations.
+
+</details>
+
+**Let’s talk:** [Portfolio](https://kyawzinwin-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kyawzinwindev) · [kyawzinwindev@gmail.com](mailto:kyawzinwindev@gmail.com)
